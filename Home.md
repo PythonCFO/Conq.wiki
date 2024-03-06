@@ -1,8 +1,26 @@
 Welcome to the Conq wiki!
 
-Potential project domains:
-1. Code for the board - all the things that can happen to a risk board,
-1. Code for combat, and
-1. Code for a turn by turn system,
+Potential game components:
+* Relay Service - Joining of a game and player communications
+* Game Server - Game state and all aspects of game play
+* Client - Visualization and player actions
 
-APIs will allow the combat system and turn by turn system to manipulate the board per the rules of the game.
+
+Relay Service
+* A hub for game participation
+* Initialize new game instances
+* Game status and administration
+
+Game Server
+* Game data model - World, Countries, Cards, Players, Armies
+* Player sequencing and turn processing
+* Game play - troop placement, attacking/defending, troop movement, card usage
+* Log game history
+
+Client
+* Connect to Relay Service / Join a Game
+* Refresh game state
+* UI presentation layer
+* Update changes
+* Game play actions
+
