@@ -1,4 +1,4 @@
-Welcome to the Conq wiki!
+# Welcome to the Conq wiki!
 
 Potential game components:
 * Relay Service - Joining of a game and player communications
