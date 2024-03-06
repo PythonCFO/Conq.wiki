@@ -6,10 +6,10 @@
 	- Owner
 	- Armies
 	- Adjacencies
-	- Coordinate position in map space
+	- Position in 2D map space
 	- Border - Vector Graphics
-- World Map
-	- Continent?
+- World
+	- Continent?  May not be needed
 - Game
 	- Players
-	- Turns
+	- Turn and Turn Step
